@@ -4,8 +4,10 @@ Explain PostgreSQL `EXPLAIN ANALYZE` JSON plans offline: compute exclusive time 
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-pg-plan-explainer
+pip install "git+https://github.com/Trysac/u271-pg-plan-explainer"
 ```
 
 ## Usage
